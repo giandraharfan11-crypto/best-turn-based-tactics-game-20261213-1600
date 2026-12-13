@@ -1,5 +1,10 @@
 # Senja di Benteng Rawa
 
+![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/giandraharfan11-crypto/best-turn-based-tactics-game-20261213-1600/rank.svg)
+![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/giandraharfan11-crypto/best-turn-based-tactics-game-20261213-1600/reward.svg)
+
+Built for make.fun's [Make the best turn-based tactics game](https://make.fun/bounty/best-turn-based-tactics-game-20261213-1600) competition.
+
 Permainan taktik bergiliran (turn-based tactics) orisinal berlatar rawa bakau saat senja.
 Pimpin regu 5 pahlawan — Penombak, Pemanah, Tabib, Kavaleri, dan Dukun Api — melewati
 3 peta melawan perampok rawa, hingga menjatuhkan Panglima Rawa di bentengnya.
@@ -29,9 +34,11 @@ Canvas 2D dan semua suara disintesis dengan WebAudio.
 
 ## Kendali
 
-- Tetikus: klik untuk bergerak/menyerang, klik kanan membatalkan mode jurus.
-- Papan ketik: panah/WASD menggerakkan kursor, Enter memilih, Spasi menunggu,
-  J jurus, U urungkan gerakan, H bantuan, P/Esc jeda, M suara.
+- Tetikus: klik petak biru untuk bergerak, klik musuh merah untuk menyerang,
+  arahkan kursor untuk melihat ramalan kerusakan, dan klik kanan membatalkan mode jurus.
+- Papan ketik: panah/WASD menggerakkan kursor, Enter memilih petak atau sasaran,
+  Spasi menunggu (mengakhiri giliran unit), J jurus, U urungkan gerakan,
+  H bantuan, P/Esc jeda, M suara.
 
 ## Fitur
 
