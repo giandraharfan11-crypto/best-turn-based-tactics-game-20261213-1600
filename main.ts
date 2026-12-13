@@ -1,3 +1,4 @@
+// Senja di Benteng Rawa — turn-based tactics entrypoint: dossier + static game server wiring.
 // Senja di Benteng Rawa — turn-based tactics entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
@@ -20,6 +21,7 @@ import { buildDossier } from './vendor/makefun-game.ts';
 import { DOSSIER_MAX_BYTES, DOSSIER_MAX_IMAGES, DossierError, GAME_PATH_MAX_BYTES, INDEX_HTML_MAX_BYTES, type DossierCaps } from './vendor/makefun-game.ts';
 
 const here = fileURLToPath(new URL('.', import.meta.url));
+// Output root: /output in the grader, or MAKEFUN_OUTPUT_DIR for a local dry run of the same copy+dossier steps.
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(out, { recursive: true });

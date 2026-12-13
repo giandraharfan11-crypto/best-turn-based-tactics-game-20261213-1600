@@ -1,5 +1,6 @@
 # Senja di Benteng Rawa
 
+![make.fun](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600.svg)
 ![rank](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/giandraharfan11-crypto/best-turn-based-tactics-game-20261213-1600/rank.svg)
 ![reward](https://make.fun/badge/best-turn-based-tactics-game-20261213-1600/giandraharfan11-crypto/best-turn-based-tactics-game-20261213-1600/reward.svg)
 
@@ -9,7 +10,9 @@ Permainan taktik bergiliran (turn-based tactics) orisinal berlatar rawa bakau sa
 Pimpin regu 5 pahlawan — Penombak, Pemanah, Tabib, Kavaleri, dan Dukun Api — melewati
 3 peta melawan perampok rawa, hingga menjatuhkan Panglima Rawa di bentengnya.
 
-Berjalan sepenuhnya luring (offline) di peramban desktop dari berkas statis di `game/`;
+Untuk mulai cepat, buka `game/index.html` langsung di peramban desktop — tidak perlu
+memasang apa pun dan tidak perlu peladen. Permainan berjalan sepenuhnya luring
+(offline) dari berkas statis di `game/`;
 tidak ada permintaan jaringan, tidak ada pustaka eksternal, semua gambar digambar dengan
 Canvas 2D dan semua suara disintesis dengan WebAudio.
 
